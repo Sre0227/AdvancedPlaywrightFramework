@@ -12,7 +12,7 @@ export class RepaymenetPage extends BasePage {
 
     public async clickOnSetupAutoPay() {
 
-        await this.elementUtil.waitForHidden(this.connectBankAccount())
+        await this.elementUtil.waitForHidden(this.connectBankAccount(),50000)
         await this.elementUtil.clickOnEement(this.btn_SetUpAutoPay(),50000)
         
         //await page.getByRole("button",{name :'Set Up Autopay'}).click()

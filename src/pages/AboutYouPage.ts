@@ -17,7 +17,7 @@ export class AboutYouPage extends BasePage {
         await this.elementUtil.enterText(this.dateOfBirth(),"02/28/1975",15000)
         await this.elementUtil.enterText(this.ssn(),"112223333",15000)
         await this.elementUtil.clickOnEement(this.btn_SeeYourOptions(),50000)
-        await this.elementUtil.waitForHidden(this.loadingSpinner());
+        await this.elementUtil.waitForHidden(this.loadingSpinner(),50000);
     
     }
 

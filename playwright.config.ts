@@ -21,7 +21,15 @@ function resolveBaseURL():string{
 export default defineConfig({
   testDir :"./src/tests",
   timeout : 215_000,
-  reporter : "html",
+  reporter : [
+    [
+      "allure-playwright",
+      {
+        resultsDir: "allure-results",
+      },
+    ],
+  ],
+  fullyParallel : true,
   expect :{
     timeout : 215_000
   },
@@ -29,7 +37,11 @@ export default defineConfig({
     browserName : "chromium",
     navigationTimeout :215_000,
     trace : "retain-on-failure",
-    screenshot : 'on'
+    screenshot : 'on',
+    viewport: null,  // disables fixed viewport, uses browser's default full size
+    launchOptions: {
+        args: ['--start-maximized']  // launches browser maximized
+    }
   },
   
 })

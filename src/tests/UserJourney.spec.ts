@@ -57,7 +57,6 @@ test.describe('userJourney',()=>{
         await plaidScreenPage.enterLoginDetails()
         await plaidScreenPage.selectBankType()
         await rePaymentPage.clickOnSetupAutoPay()
-        //await page.pause()
         await reviewLoanDetailsPage.clickOnLoanAgreement()
         await signAggrementPage.clickSignAgreement()
 
